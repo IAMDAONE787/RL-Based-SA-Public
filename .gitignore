@@ -1,0 +1,3 @@
+*.pkl
+*.pyc
+/venv-python3.10

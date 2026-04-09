@@ -1,0 +1,399 @@
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=rosenbrock_ppo ++model_path=models/dixon2-ppo.pt
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/dixon2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.1898
+1x, K=256, random seed 2 sampled: 0.1835
+1x, K=256, random seed 3 sampled: 0.1423
+1x, K=256, random seed 4 sampled: 0.1923
+1x, K=256, random seed 5 sampled: 0.1304
+2x, K=512, random seed 1 sampled: 0.0808
+2x, K=512, random seed 2 sampled: 0.0711
+2x, K=512, random seed 3 sampled: 0.1050
+2x, K=512, random seed 4 sampled: 0.1315
+2x, K=512, random seed 5 sampled: 0.1298
+5x, K=1280, random seed 1 sampled: 0.0378
+5x, K=1280, random seed 2 sampled: 0.0178
+5x, K=1280, random seed 3 sampled: 0.0249
+5x, K=1280, random seed 4 sampled: 0.0317
+5x, K=1280, random seed 5 sampled: 0.0382
+10x, K=2560, random seed 1 sampled: 0.0067
+10x, K=2560, random seed 1 random: 0.015
+10x, K=2560, random seed 1 asa: 0.017
+10x, K=2560, random seed 2 sampled: 0.0058
+10x, K=2560, random seed 2 random: 0.016
+10x, K=2560, random seed 2 asa: 0.016
+10x, K=2560, random seed 3 sampled: 0.0124
+10x, K=2560, random seed 3 random: 0.016
+10x, K=2560, random seed 3 asa: 0.018
+10x, K=2560, random seed 4 sampled: 0.0089
+10x, K=2560, random seed 4 random: 0.017
+10x, K=2560, random seed 4 asa: 0.015
+10x, K=2560, random seed 5 sampled: 0.0068
+10x, K=2560, random seed 5 random: 0.015
+10x, K=2560, random seed 5 asa: 0.017
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=rosenbrock_ppo ++model_path=models/dixon2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/rosenbrock
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x        0.16764 +- 0.02601       0:00:00
+  Greedy    1x        0.16764 +- 0.02601       0:00:00
+ Sampled    2x        0.10361 +- 0.02466       0:00:00
+ Sampled    5x        0.03008 +- 0.00782       0:00:00
+  Random   10x        0.01594 +- 0.00047       0:00:00
+     ASA   10x        0.01684 +- 0.00123       0:00:00
+ Sampled   10x        0.00812 +- 0.00236       0:00:00
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=rosenbrock_ppo ++model_path=models/ackley2-ppo.pt        
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/ackley2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.0319
+1x, K=256, random seed 2 sampled: 0.0248
+1x, K=256, random seed 3 sampled: 0.0250
+1x, K=256, random seed 4 sampled: 0.0214
+1x, K=256, random seed 5 sampled: 0.0194
+2x, K=512, random seed 1 sampled: 0.0067
+2x, K=512, random seed 2 sampled: 0.0085
+2x, K=512, random seed 3 sampled: 0.0090
+2x, K=512, random seed 4 sampled: 0.0097
+2x, K=512, random seed 5 sampled: 0.0088
+5x, K=1280, random seed 1 sampled: 0.0030
+5x, K=1280, random seed 2 sampled: 0.0030
+5x, K=1280, random seed 3 sampled: 0.0033
+5x, K=1280, random seed 4 sampled: 0.0029
+5x, K=1280, random seed 5 sampled: 0.0027
+10x, K=2560, random seed 1 sampled: 0.0017
+10x, K=2560, random seed 1 random: 0.015
+10x, K=2560, random seed 1 asa: 0.017
+10x, K=2560, random seed 2 sampled: 0.0014
+10x, K=2560, random seed 2 random: 0.016
+10x, K=2560, random seed 2 asa: 0.016
+10x, K=2560, random seed 3 sampled: 0.0014
+10x, K=2560, random seed 3 random: 0.016
+10x, K=2560, random seed 3 asa: 0.018
+10x, K=2560, random seed 4 sampled: 0.0013
+10x, K=2560, random seed 4 random: 0.017
+10x, K=2560, random seed 4 asa: 0.015
+10x, K=2560, random seed 5 sampled: 0.0013
+10x, K=2560, random seed 5 random: 0.015
+10x, K=2560, random seed 5 asa: 0.017
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=rosenbrock_ppo ++model_path=models/ackley2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/rosenbrock
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x        0.02449 +- 0.00426       0:00:00
+  Greedy    1x        0.02449 +- 0.00426       0:00:00
+ Sampled    2x        0.00855 +- 0.00098       0:00:00
+ Sampled    5x        0.00298 +- 0.00021       0:00:00
+  Random   10x        0.01594 +- 0.00047       0:00:00
+     ASA   10x        0.01684 +- 0.00123       0:00:00
+ Sampled   10x        0.00142 +- 0.00016       0:00:00
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=dixon_ppo ++model_path=models/dixon2-ppo.pt   
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/dixon2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.0071
+1x, K=256, random seed 2 sampled: 0.0333
+1x, K=256, random seed 3 sampled: 0.0081
+1x, K=256, random seed 4 sampled: 0.0076
+1x, K=256, random seed 5 sampled: 0.0099
+2x, K=512, random seed 1 sampled: 0.0036
+2x, K=512, random seed 2 sampled: 0.0035
+2x, K=512, random seed 3 sampled: 0.0035
+2x, K=512, random seed 4 sampled: 0.0038
+2x, K=512, random seed 5 sampled: 0.0085
+5x, K=1280, random seed 1 sampled: 0.0013
+5x, K=1280, random seed 2 sampled: 0.0013
+5x, K=1280, random seed 3 sampled: 0.0013
+5x, K=1280, random seed 4 sampled: 0.0013
+5x, K=1280, random seed 5 sampled: 0.0013
+10x, K=2560, random seed 1 sampled: 0.0006
+10x, K=2560, random seed 1 random: 0.002
+10x, K=2560, random seed 1 asa: 0.002
+10x, K=2560, random seed 2 sampled: 0.0006
+10x, K=2560, random seed 2 random: 0.002
+10x, K=2560, random seed 2 asa: 0.002
+10x, K=2560, random seed 3 sampled: 0.0007
+10x, K=2560, random seed 3 random: 0.002
+10x, K=2560, random seed 3 asa: 0.002
+10x, K=2560, random seed 4 sampled: 0.0006
+10x, K=2560, random seed 4 random: 0.002
+10x, K=2560, random seed 4 asa: 0.002
+10x, K=2560, random seed 5 sampled: 0.0007
+10x, K=2560, random seed 5 random: 0.002
+10x, K=2560, random seed 5 asa: 0.002
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=dixon_ppo ++model_path=models/dixon2-ppo.pt
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/dixon2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.00709
+1x, K=256, random seed 2 sampled: 0.03334
+1x, K=256, random seed 3 sampled: 0.00811
+1x, K=256, random seed 4 sampled: 0.00759
+1x, K=256, random seed 5 sampled: 0.00986
+2x, K=512, random seed 1 sampled: 0.00362
+2x, K=512, random seed 2 sampled: 0.00347
+2x, K=512, random seed 3 sampled: 0.00351
+2x, K=512, random seed 4 sampled: 0.00383
+2x, K=512, random seed 5 sampled: 0.00847
+5x, K=1280, random seed 1 sampled: 0.00125
+5x, K=1280, random seed 2 sampled: 0.00128
+5x, K=1280, random seed 3 sampled: 0.00128
+5x, K=1280, random seed 4 sampled: 0.00131
+5x, K=1280, random seed 5 sampled: 0.00133
+10x, K=2560, random seed 1 sampled: 0.00062
+10x, K=2560, random seed 1 random: 0.00219
+10x, K=2560, random seed 1 asa: 0.00230
+10x, K=2560, random seed 2 sampled: 0.00062
+10x, K=2560, random seed 2 random: 0.00210
+10x, K=2560, random seed 2 asa: 0.00223
+10x, K=2560, random seed 3 sampled: 0.00071
+10x, K=2560, random seed 3 random: 0.00238
+10x, K=2560, random seed 3 asa: 0.00247
+10x, K=2560, random seed 4 sampled: 0.00065
+10x, K=2560, random seed 4 random: 0.00206
+10x, K=2560, random seed 4 asa: 0.00232
+10x, K=2560, random seed 5 sampled: 0.00069
+10x, K=2560, random seed 5 random: 0.00211
+10x, K=2560, random seed 5 asa: 0.00244
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=dixon_ppo ++model_path=models/dixon2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/dixon
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x         0.0132 +- 0.01011       0:00:00
+  Greedy    1x         0.0132 +- 0.01011       0:00:00
+ Sampled    2x        0.00458 +- 0.00195       0:00:00
+ Sampled    5x          0.00129 +- 3e-05       0:00:00
+  Random   10x        0.00217 +- 0.00011       0:00:00
+     ASA   10x          0.00235 +- 9e-05       0:00:00
+ Sampled   10x          0.00066 +- 4e-05       0:00:00
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=dixon_ppo ++model_path=models/rosenbrock2-ppo.pt    
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/rosenbrock2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.00893
+1x, K=256, random seed 2 sampled: 0.00934
+1x, K=256, random seed 3 sampled: 0.00815
+1x, K=256, random seed 4 sampled: 0.00816
+1x, K=256, random seed 5 sampled: 0.00831
+2x, K=512, random seed 1 sampled: 0.00494
+2x, K=512, random seed 2 sampled: 0.00429
+2x, K=512, random seed 3 sampled: 0.00440
+2x, K=512, random seed 4 sampled: 0.00478
+2x, K=512, random seed 5 sampled: 0.00408
+5x, K=1280, random seed 1 sampled: 0.00151
+5x, K=1280, random seed 2 sampled: 0.00172
+5x, K=1280, random seed 3 sampled: 0.00167
+5x, K=1280, random seed 4 sampled: 0.00186
+5x, K=1280, random seed 5 sampled: 0.00178
+10x, K=2560, random seed 1 sampled: 0.00089
+10x, K=2560, random seed 1 random: 0.00219
+10x, K=2560, random seed 1 asa: 0.00230
+10x, K=2560, random seed 2 sampled: 0.00089
+10x, K=2560, random seed 2 random: 0.00210
+10x, K=2560, random seed 2 asa: 0.00223
+10x, K=2560, random seed 3 sampled: 0.00082
+10x, K=2560, random seed 3 random: 0.00238
+10x, K=2560, random seed 3 asa: 0.00247
+10x, K=2560, random seed 4 sampled: 0.00086
+10x, K=2560, random seed 4 random: 0.00206
+10x, K=2560, random seed 4 asa: 0.00232
+10x, K=2560, random seed 5 sampled: 0.00081
+10x, K=2560, random seed 5 random: 0.00211
+10x, K=2560, random seed 5 asa: 0.00244
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=dixon_ppo ++model_path=models/rosenbrock2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/dixon
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x        0.00858 +- 0.00048       0:00:00
+  Greedy    1x        0.00858 +- 0.00048       0:00:00
+ Sampled    2x         0.0045 +- 0.00031       0:00:00
+ Sampled    5x        0.00171 +- 0.00012       0:00:00
+  Random   10x        0.00217 +- 0.00011       0:00:00
+     ASA   10x          0.00235 +- 9e-05       0:00:00
+ Sampled   10x          0.00085 +- 4e-05       0:00:00
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=dixon_ppo ++model_path=models/ackley2-ppo.pt             
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/ackley2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.03258
+1x, K=256, random seed 2 sampled: 0.02725
+1x, K=256, random seed 3 sampled: 0.02998
+1x, K=256, random seed 4 sampled: 0.02749
+1x, K=256, random seed 5 sampled: 0.02990
+2x, K=512, random seed 1 sampled: 0.01306
+2x, K=512, random seed 2 sampled: 0.01273
+2x, K=512, random seed 3 sampled: 0.01349
+2x, K=512, random seed 4 sampled: 0.01147
+2x, K=512, random seed 5 sampled: 0.01192
+5x, K=1280, random seed 1 sampled: 0.00571
+5x, K=1280, random seed 2 sampled: 0.00329
+5x, K=1280, random seed 3 sampled: 0.00340
+5x, K=1280, random seed 4 sampled: 0.00465
+5x, K=1280, random seed 5 sampled: 0.00376
+10x, K=2560, random seed 1 sampled: 0.00242
+10x, K=2560, random seed 1 random: 0.00219
+10x, K=2560, random seed 1 asa: 0.00230
+10x, K=2560, random seed 2 sampled: 0.00167
+10x, K=2560, random seed 2 random: 0.00210
+10x, K=2560, random seed 2 asa: 0.00223
+10x, K=2560, random seed 3 sampled: 0.00160
+10x, K=2560, random seed 3 random: 0.00238
+10x, K=2560, random seed 3 asa: 0.00247
+10x, K=2560, random seed 4 sampled: 0.00236
+10x, K=2560, random seed 4 random: 0.00206
+10x, K=2560, random seed 4 asa: 0.00232
+10x, K=2560, random seed 5 sampled: 0.00187
+10x, K=2560, random seed 5 random: 0.00211
+10x, K=2560, random seed 5 asa: 0.00244
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=dixon_ppo ++model_path=models/ackley2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/dixon
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x        0.02944 +- 0.00195       0:00:00
+  Greedy    1x        0.02944 +- 0.00195       0:00:00
+ Sampled    2x        0.01254 +- 0.00074       0:00:00
+ Sampled    5x        0.00416 +- 0.00091       0:00:00
+  Random   10x        0.00217 +- 0.00011       0:00:00
+     ASA   10x          0.00235 +- 9e-05       0:00:00
+ Sampled   10x        0.00198 +- 0.00034       0:00:00
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=ackley_ppo ++model_path=models/ackley2-ppo.pt   
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/ackley2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.01854
+1x, K=256, random seed 2 sampled: 0.01089
+1x, K=256, random seed 3 sampled: 0.00911
+1x, K=256, random seed 4 sampled: 0.01605
+1x, K=256, random seed 5 sampled: 0.01162
+2x, K=512, random seed 1 sampled: 0.00586
+2x, K=512, random seed 2 sampled: 0.00667
+2x, K=512, random seed 3 sampled: 0.00611
+2x, K=512, random seed 4 sampled: 0.00683
+2x, K=512, random seed 5 sampled: 0.00847
+5x, K=1280, random seed 1 sampled: 0.00359
+5x, K=1280, random seed 2 sampled: 0.01290
+5x, K=1280, random seed 3 sampled: 0.00451
+5x, K=1280, random seed 4 sampled: 0.00393
+5x, K=1280, random seed 5 sampled: 0.00408
+10x, K=2560, random seed 1 sampled: 0.00259
+10x, K=2560, random seed 1 random: 0.11758
+10x, K=2560, random seed 1 asa: 0.10852
+10x, K=2560, random seed 2 sampled: 0.00279
+10x, K=2560, random seed 2 random: 0.14152
+10x, K=2560, random seed 2 asa: 0.11396
+10x, K=2560, random seed 3 sampled: 0.00249
+10x, K=2560, random seed 3 random: 0.13297
+10x, K=2560, random seed 3 asa: 0.10884
+10x, K=2560, random seed 4 sampled: 0.00259
+10x, K=2560, random seed 4 random: 0.11712
+10x, K=2560, random seed 4 asa: 0.10149
+10x, K=2560, random seed 5 sampled: 0.00373
+10x, K=2560, random seed 5 random: 0.11135
+10x, K=2560, random seed 5 asa: 0.08668
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=ackley_ppo ++model_path=models/rosenbrock2-ppo.pt
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/rosenbrock2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.23128
+1x, K=256, random seed 2 sampled: 0.27989
+1x, K=256, random seed 3 sampled: 0.26774
+1x, K=256, random seed 4 sampled: 0.25954
+1x, K=256, random seed 5 sampled: 0.30228
+2x, K=512, random seed 1 sampled: 0.21726
+2x, K=512, random seed 2 sampled: 0.19245
+2x, K=512, random seed 3 sampled: 0.19418
+2x, K=512, random seed 4 sampled: 0.19543
+2x, K=512, random seed 5 sampled: 0.21357
+5x, K=1280, random seed 1 sampled: 0.11954
+5x, K=1280, random seed 2 sampled: 0.12514
+5x, K=1280, random seed 3 sampled: 0.12940
+5x, K=1280, random seed 4 sampled: 0.12019
+5x, K=1280, random seed 5 sampled: 0.13374
+10x, K=2560, random seed 1 sampled: 0.09916
+10x, K=2560, random seed 1 random: 0.11758
+10x, K=2560, random seed 1 asa: 0.10852
+10x, K=2560, random seed 2 sampled: 0.10003
+10x, K=2560, random seed 2 random: 0.14152
+10x, K=2560, random seed 2 asa: 0.11396
+10x, K=2560, random seed 3 sampled: 0.09546
+10x, K=2560, random seed 3 random: 0.13297
+10x, K=2560, random seed 3 asa: 0.10884
+10x, K=2560, random seed 4 sampled: 0.10006
+10x, K=2560, random seed 4 random: 0.11712
+10x, K=2560, random seed 4 asa: 0.10149
+10x, K=2560, random seed 5 sampled: 0.09377
+10x, K=2560, random seed 5 random: 0.11135
+10x, K=2560, random seed 5 asa: 0.08668
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=ackley_ppo ++model_path=models/rosenbrock2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/ackley
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x         0.26814 +- 0.0234       0:00:00
+  Greedy    1x         0.26814 +- 0.0234       0:00:00
+ Sampled    2x        0.20258 +- 0.01059       0:00:00
+ Sampled    5x         0.1256 +- 0.00542       0:00:00
+  Random   10x        0.12411 +- 0.01128       0:00:00
+     ASA   10x         0.1039 +- 0.00948       0:00:00
+ Sampled   10x        0.09769 +- 0.00259       0:00:00
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/eval.py +experiment=ackley_ppo ++model_path=models/dixon2-ppo.pt              
+CUDA device not found. Running on cpu.
+/Users/iamdaone/Desktop/RL Based SA/scripts/eval.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  actor.load_state_dict(torch.load(os.path.join(cfg.model_path), map_location=cfg.device))
+Loaded model at  models/dixon2-ppo.pt
+1x, K=256, random seed 1 sampled: 0.21492
+1x, K=256, random seed 2 sampled: 0.23528
+1x, K=256, random seed 3 sampled: 0.23537
+1x, K=256, random seed 4 sampled: 0.20028
+1x, K=256, random seed 5 sampled: 0.22358
+2x, K=512, random seed 1 sampled: 0.15124
+2x, K=512, random seed 2 sampled: 0.18967
+2x, K=512, random seed 3 sampled: 0.17725
+2x, K=512, random seed 4 sampled: 0.15574
+2x, K=512, random seed 5 sampled: 0.14285
+5x, K=1280, random seed 1 sampled: 0.09124
+5x, K=1280, random seed 2 sampled: 0.10103
+5x, K=1280, random seed 3 sampled: 0.11448
+5x, K=1280, random seed 4 sampled: 0.09452
+5x, K=1280, random seed 5 sampled: 0.07991
+10x, K=2560, random seed 1 sampled: 0.07664
+10x, K=2560, random seed 1 random: 0.11758
+10x, K=2560, random seed 1 asa: 0.10852
+10x, K=2560, random seed 2 sampled: 0.07378
+10x, K=2560, random seed 2 random: 0.14152
+10x, K=2560, random seed 2 asa: 0.11396
+10x, K=2560, random seed 3 sampled: 0.08291
+10x, K=2560, random seed 3 random: 0.13297
+10x, K=2560, random seed 3 asa: 0.10884
+10x, K=2560, random seed 4 sampled: 0.07602
+10x, K=2560, random seed 4 random: 0.11712
+10x, K=2560, random seed 4 asa: 0.10149
+10x, K=2560, random seed 5 sampled: 0.05582
+10x, K=2560, random seed 5 random: 0.11135
+10x, K=2560, random seed 5 asa: 0.08668
+iamdaone@Nathans-MacBook-Pro RL Based SA % python3 scripts/print_results.py +experiment=ackley_ppo ++model_path=models/dixon2-ppo.pt
+/Users/iamdaone/Desktop/RL Based SA/outputs/results/ackley
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/storage.py:414: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(io.BytesIO(b))
+    MODE     K                      COST          TIME
+ Sampled    1x        0.22189 +- 0.01326       0:00:00
+  Greedy    1x        0.22189 +- 0.01326       0:00:00
+ Sampled    2x        0.16335 +- 0.01738       0:00:00
+ Sampled    5x         0.09624 +- 0.0114       0:00:00
+  Random   10x        0.12411 +- 0.01128       0:00:00
+     ASA   10x         0.1039 +- 0.00948       0:00:00
+ Sampled   10x        0.07303 +- 0.00913       0:00:00

@@ -1,0 +1,2000 @@
+Epoch: 0 
+Training loss: -16.8717 
+Epoch: 1 
+Training loss: -17.7129 
+Epoch: 2 
+Training loss: -17.6427 
+Epoch: 3 
+Training loss: -17.8879 
+Epoch: 4 
+Training loss: -18.7247 
+Epoch: 5 
+Training loss: -18.4254 
+Epoch: 6 
+Training loss: -18.7197 
+Epoch: 7 
+Training loss: -19.2219 
+Epoch: 8 
+Training loss: -18.7733 
+Epoch: 9 
+Training loss: -19.2111 
+Epoch: 10 
+Training loss: -19.1641 
+Epoch: 11 
+Training loss: -19.2424 
+Epoch: 12 
+Training loss: -19.3662 
+Epoch: 13 
+Training loss: -19.8934 
+Epoch: 14 
+Training loss: -19.8035 
+Epoch: 15 
+Training loss: -19.7917 
+Epoch: 16 
+Training loss: -19.6346 
+Epoch: 17 
+Training loss: -19.3191 
+Epoch: 18 
+Training loss: -19.5049 
+Epoch: 19 
+Training loss: -19.6521 
+Epoch: 20 
+Training loss: -19.2837 
+Epoch: 21 
+Training loss: -19.6320 
+Epoch: 22 
+Training loss: -19.2419 
+Epoch: 23 
+Training loss: -18.9812 
+Epoch: 24 
+Training loss: -18.9547 
+Epoch: 25 
+Training loss: -18.8916 
+Epoch: 26 
+Training loss: -19.5510 
+Epoch: 27 
+Training loss: -19.4319 
+Epoch: 28 
+Training loss: -19.6455 
+Epoch: 29 
+Training loss: -19.4505 
+Epoch: 30 
+Training loss: -19.3983 
+Epoch: 31 
+Training loss: -19.5018 
+Epoch: 32 
+Training loss: -19.8409 
+Epoch: 33 
+Training loss: -19.7465 
+Epoch: 34 
+Training loss: -19.5713 
+Epoch: 35 
+Training loss: -19.7223 
+Epoch: 36 
+Training loss: -19.6215 
+Epoch: 37 
+Training loss: -19.5640 
+Epoch: 38 
+Training loss: -20.0107 
+Epoch: 39 
+Training loss: -19.3698 
+Epoch: 40 
+Training loss: -19.5847 
+Epoch: 41 
+Training loss: -19.6267 
+Epoch: 42 
+Training loss: -20.1532 
+Epoch: 43 
+Training loss: -19.5610 
+Epoch: 44 
+Training loss: -19.7298 
+Epoch: 45 
+Training loss: -19.5667 
+Epoch: 46 
+Training loss: -19.7713 
+Epoch: 47 
+Training loss: -19.7016 
+Epoch: 48 
+Training loss: -20.1090 
+Epoch: 49 
+Training loss: -20.1590 
+Epoch: 50 
+Training loss: -19.7369 
+Epoch: 51 
+Training loss: -20.0498 
+Epoch: 52 
+Training loss: -19.8717 
+Epoch: 53 
+Training loss: -20.0591 
+Epoch: 54 
+Training loss: -19.8666 
+Epoch: 55 
+Training loss: -19.5318 
+Epoch: 56 
+Training loss: -20.0692 
+Epoch: 57 
+Training loss: -20.0419 
+Epoch: 58 
+Training loss: -19.8587 
+Epoch: 59 
+Training loss: -19.6871 
+Epoch: 60 
+Training loss: -20.1124 
+Epoch: 61 
+Training loss: -19.8429 
+Epoch: 62 
+Training loss: -19.9291 
+Epoch: 63 
+Training loss: -19.9219 
+Epoch: 64 
+Training loss: -19.6553 
+Epoch: 65 
+Training loss: -19.8954 
+Epoch: 66 
+Training loss: -19.5425 
+Epoch: 67 
+Training loss: -20.0375 
+Epoch: 68 
+Training loss: -20.0043 
+Epoch: 69 
+Training loss: -20.0303 
+Epoch: 70 
+Training loss: -19.8285 
+Epoch: 71 
+Training loss: -19.4627 
+Epoch: 72 
+Training loss: -20.0074 
+Epoch: 73 
+Training loss: -19.8553 
+Epoch: 74 
+Training loss: -19.9373 
+Epoch: 75 
+Training loss: -19.6468 
+Epoch: 76 
+Training loss: -20.2646 
+Epoch: 77 
+Training loss: -19.5515 
+Epoch: 78 
+Training loss: -19.9859 
+Epoch: 79 
+Training loss: -19.9640 
+Epoch: 80 
+Training loss: -19.9306 
+Epoch: 81 
+Training loss: -19.8447 
+Epoch: 82 
+Training loss: -19.9688 
+Epoch: 83 
+Training loss: -19.7018 
+Epoch: 84 
+Training loss: -20.0302 
+Epoch: 85 
+Training loss: -19.7975 
+Epoch: 86 
+Training loss: -19.5967 
+Epoch: 87 
+Training loss: -19.7002 
+Epoch: 88 
+Training loss: -20.0954 
+Epoch: 89 
+Training loss: -19.6962 
+Epoch: 90 
+Training loss: -19.6230 
+Epoch: 91 
+Training loss: -20.1150 
+Epoch: 92 
+Training loss: -19.7202 
+Epoch: 93 
+Training loss: -19.9499 
+Epoch: 94 
+Training loss: -20.1818 
+Epoch: 95 
+Training loss: -20.1820 
+Epoch: 96 
+Training loss: -20.4183 
+Epoch: 97 
+Training loss: -19.6291 
+Epoch: 98 
+Training loss: -19.9182 
+Epoch: 99 
+Training loss: -20.0307 
+Epoch: 100 
+Training loss: -20.1267 
+Epoch: 101 
+Training loss: -19.7000 
+Epoch: 102 
+Training loss: -20.0861 
+Epoch: 103 
+Training loss: -19.9145 
+Epoch: 104 
+Training loss: -19.7188 
+Epoch: 105 
+Training loss: -19.7081 
+Epoch: 106 
+Training loss: -20.0970 
+Epoch: 107 
+Training loss: -19.4481 
+Epoch: 108 
+Training loss: -19.6134 
+Epoch: 109 
+Training loss: -19.3815 
+Epoch: 110 
+Training loss: -19.9525 
+Epoch: 111 
+Training loss: -20.1399 
+Epoch: 112 
+Training loss: -20.4202 
+Epoch: 113 
+Training loss: -19.9914 
+Epoch: 114 
+Training loss: -20.0240 
+Epoch: 115 
+Training loss: -20.1414 
+Epoch: 116 
+Training loss: -19.7775 
+Epoch: 117 
+Training loss: -20.0808 
+Epoch: 118 
+Training loss: -19.9012 
+Epoch: 119 
+Training loss: -20.1926 
+Epoch: 120 
+Training loss: -20.2060 
+Epoch: 121 
+Training loss: -20.1510 
+Epoch: 122 
+Training loss: -19.8491 
+Epoch: 123 
+Training loss: -19.9238 
+Epoch: 124 
+Training loss: -20.0826 
+Epoch: 125 
+Training loss: -20.3478 
+Epoch: 126 
+Training loss: -19.6460 
+Epoch: 127 
+Training loss: -20.1265 
+Epoch: 128 
+Training loss: -20.3288 
+Epoch: 129 
+Training loss: -19.5591 
+Epoch: 130 
+Training loss: -19.5312 
+Epoch: 131 
+Training loss: -20.1776 
+Epoch: 132 
+Training loss: -19.9333 
+Epoch: 133 
+Training loss: -19.9258 
+Epoch: 134 
+Training loss: -20.0288 
+Epoch: 135 
+Training loss: -20.1168 
+Epoch: 136 
+Training loss: -20.0945 
+Epoch: 137 
+Training loss: -19.8483 
+Epoch: 138 
+Training loss: -19.8120 
+Epoch: 139 
+Training loss: -20.0613 
+Epoch: 140 
+Training loss: -19.7927 
+Epoch: 141 
+Training loss: -20.0584 
+Epoch: 142 
+Training loss: -19.9082 
+Epoch: 143 
+Training loss: -19.6625 
+Epoch: 144 
+Training loss: -19.9139 
+Epoch: 145 
+Training loss: -19.6629 
+Epoch: 146 
+Training loss: -19.7322 
+Epoch: 147 
+Training loss: -20.0582 
+Epoch: 148 
+Training loss: -19.8285 
+Epoch: 149 
+Training loss: -19.8342 
+Epoch: 150 
+Training loss: -20.1678 
+Epoch: 151 
+Training loss: -19.9321 
+Epoch: 152 
+Training loss: -19.8322 
+Epoch: 153 
+Training loss: -19.7185 
+Epoch: 154 
+Training loss: -19.9564 
+Epoch: 155 
+Training loss: -19.5473 
+Epoch: 156 
+Training loss: -19.7303 
+Epoch: 157 
+Training loss: -20.1141 
+Epoch: 158 
+Training loss: -20.3196 
+Epoch: 159 
+Training loss: -19.8491 
+Epoch: 160 
+Training loss: -19.8560 
+Epoch: 161 
+Training loss: -19.8748 
+Epoch: 162 
+Training loss: -19.7214 
+Epoch: 163 
+Training loss: -19.9443 
+Epoch: 164 
+Training loss: -19.6707 
+Epoch: 165 
+Training loss: -19.5660 
+Epoch: 166 
+Training loss: -20.1997 
+Epoch: 167 
+Training loss: -20.1293 
+Epoch: 168 
+Training loss: -20.0643 
+Epoch: 169 
+Training loss: -20.0255 
+Epoch: 170 
+Training loss: -20.0351 
+Epoch: 171 
+Training loss: -20.0470 
+Epoch: 172 
+Training loss: -19.9210 
+Epoch: 173 
+Training loss: -20.0982 
+Epoch: 174 
+Training loss: -19.8358 
+Epoch: 175 
+Training loss: -19.8762 
+Epoch: 176 
+Training loss: -20.1763 
+Epoch: 177 
+Training loss: -20.0955 
+Epoch: 178 
+Training loss: -20.0061 
+Epoch: 179 
+Training loss: -19.5309 
+Epoch: 180 
+Training loss: -19.8108 
+Epoch: 181 
+Training loss: -19.7645 
+Epoch: 182 
+Training loss: -20.1250 
+Epoch: 183 
+Training loss: -19.7642 
+Epoch: 184 
+Training loss: -20.0579 
+Epoch: 185 
+Training loss: -19.7135 
+Epoch: 186 
+Training loss: -19.9166 
+Epoch: 187 
+Training loss: -19.5521 
+Epoch: 188 
+Training loss: -19.7789 
+Epoch: 189 
+Training loss: -20.0876 
+Epoch: 190 
+Training loss: -19.8007 
+Epoch: 191 
+Training loss: -20.0623 
+Epoch: 192 
+Training loss: -19.9696 
+Epoch: 193 
+Training loss: -20.0368 
+Epoch: 194 
+Training loss: -19.6743 
+Epoch: 195 
+Training loss: -19.8469 
+Epoch: 196 
+Training loss: -19.7671 
+Epoch: 197 
+Training loss: -20.0141 
+Epoch: 198 
+Training loss: -20.1898 
+Epoch: 199 
+Training loss: -19.7649 
+Epoch: 200 
+Training loss: -20.2091 
+Epoch: 201 
+Training loss: -19.9029 
+Epoch: 202 
+Training loss: -20.3154 
+Epoch: 203 
+Training loss: -20.2154 
+Epoch: 204 
+Training loss: -19.9554 
+Epoch: 205 
+Training loss: -19.9004 
+Epoch: 206 
+Training loss: -20.0948 
+Epoch: 207 
+Training loss: -20.2358 
+Epoch: 208 
+Training loss: -20.3574 
+Epoch: 209 
+Training loss: -20.4756 
+Epoch: 210 
+Training loss: -19.8974 
+Epoch: 211 
+Training loss: -20.0836 
+Epoch: 212 
+Training loss: -20.2640 
+Epoch: 213 
+Training loss: -19.5972 
+Epoch: 214 
+Training loss: -20.2577 
+Epoch: 215 
+Training loss: -19.9493 
+Epoch: 216 
+Training loss: -19.7844 
+Epoch: 217 
+Training loss: -19.9928 
+Epoch: 218 
+Training loss: -20.0404 
+Epoch: 219 
+Training loss: -20.1845 
+Epoch: 220 
+Training loss: -19.8799 
+Epoch: 221 
+Training loss: -19.8691 
+Epoch: 222 
+Training loss: -19.9756 
+Epoch: 223 
+Training loss: -19.8461 
+Epoch: 224 
+Training loss: -19.8906 
+Epoch: 225 
+Training loss: -20.0738 
+Epoch: 226 
+Training loss: -20.1042 
+Epoch: 227 
+Training loss: -19.8990 
+Epoch: 228 
+Training loss: -19.8659 
+Epoch: 229 
+Training loss: -20.0748 
+Epoch: 230 
+Training loss: -19.9993 
+Epoch: 231 
+Training loss: -19.7910 
+Epoch: 232 
+Training loss: -20.0513 
+Epoch: 233 
+Training loss: -20.0048 
+Epoch: 234 
+Training loss: -19.4508 
+Epoch: 235 
+Training loss: -19.7332 
+Epoch: 236 
+Training loss: -20.0119 
+Epoch: 237 
+Training loss: -20.0116 
+Epoch: 238 
+Training loss: -19.6244 
+Epoch: 239 
+Training loss: -20.2376 
+Epoch: 240 
+Training loss: -20.1498 
+Epoch: 241 
+Training loss: -19.8512 
+Epoch: 242 
+Training loss: -19.6353 
+Epoch: 243 
+Training loss: -19.9781 
+Epoch: 244 
+Training loss: -20.3157 
+Epoch: 245 
+Training loss: -19.6156 
+Epoch: 246 
+Training loss: -19.7188 
+Epoch: 247 
+Training loss: -19.6525 
+Epoch: 248 
+Training loss: -19.8128 
+Epoch: 249 
+Training loss: -19.5813 
+Epoch: 250 
+Training loss: -19.8423 
+Epoch: 251 
+Training loss: -19.6674 
+Epoch: 252 
+Training loss: -20.2722 
+Epoch: 253 
+Training loss: -19.7495 
+Epoch: 254 
+Training loss: -20.0187 
+Epoch: 255 
+Training loss: -20.0377 
+Epoch: 256 
+Training loss: -19.7391 
+Epoch: 257 
+Training loss: -19.9180 
+Epoch: 258 
+Training loss: -20.4102 
+Epoch: 259 
+Training loss: -19.6370 
+Epoch: 260 
+Training loss: -19.9121 
+Epoch: 261 
+Training loss: -19.7392 
+Epoch: 262 
+Training loss: -19.7335 
+Epoch: 263 
+Training loss: -19.7606 
+Epoch: 264 
+Training loss: -19.5818 
+Epoch: 265 
+Training loss: -20.2321 
+Epoch: 266 
+Training loss: -20.2089 
+Epoch: 267 
+Training loss: -19.9682 
+Epoch: 268 
+Training loss: -20.0577 
+Epoch: 269 
+Training loss: -20.1528 
+Epoch: 270 
+Training loss: -20.0158 
+Epoch: 271 
+Training loss: -20.1952 
+Epoch: 272 
+Training loss: -20.1078 
+Epoch: 273 
+Training loss: -20.0572 
+Epoch: 274 
+Training loss: -19.9597 
+Epoch: 275 
+Training loss: -19.7799 
+Epoch: 276 
+Training loss: -20.1413 
+Epoch: 277 
+Training loss: -19.5586 
+Epoch: 278 
+Training loss: -20.4022 
+Epoch: 279 
+Training loss: -19.8764 
+Epoch: 280 
+Training loss: -20.0515 
+Epoch: 281 
+Training loss: -19.2684 
+Epoch: 282 
+Training loss: -19.8764 
+Epoch: 283 
+Training loss: -19.8971 
+Epoch: 284 
+Training loss: -19.8965 
+Epoch: 285 
+Training loss: -20.2276 
+Epoch: 286 
+Training loss: -19.8025 
+Epoch: 287 
+Training loss: -19.7753 
+Epoch: 288 
+Training loss: -19.9553 
+Epoch: 289 
+Training loss: -19.9951 
+Epoch: 290 
+Training loss: -19.9020 
+Epoch: 291 
+Training loss: -19.6391 
+Epoch: 292 
+Training loss: -19.9035 
+Epoch: 293 
+Training loss: -19.7451 
+Epoch: 294 
+Training loss: -19.9881 
+Epoch: 295 
+Training loss: -19.7052 
+Epoch: 296 
+Training loss: -19.8313 
+Epoch: 297 
+Training loss: -19.7668 
+Epoch: 298 
+Training loss: -19.5049 
+Epoch: 299 
+Training loss: -19.6255 
+Epoch: 300 
+Training loss: -19.7057 
+Epoch: 301 
+Training loss: -19.8529 
+Epoch: 302 
+Training loss: -19.9947 
+Epoch: 303 
+Training loss: -19.8830 
+Epoch: 304 
+Training loss: -19.8758 
+Epoch: 305 
+Training loss: -20.0323 
+Epoch: 306 
+Training loss: -19.7606 
+Epoch: 307 
+Training loss: -19.7316 
+Epoch: 308 
+Training loss: -19.5986 
+Epoch: 309 
+Training loss: -19.7880 
+Epoch: 310 
+Training loss: -19.5203 
+Epoch: 311 
+Training loss: -19.4498 
+Epoch: 312 
+Training loss: -19.8562 
+Epoch: 313 
+Training loss: -19.9315 
+Epoch: 314 
+Training loss: -19.6663 
+Epoch: 315 
+Training loss: -19.6764 
+Epoch: 316 
+Training loss: -19.3427 
+Epoch: 317 
+Training loss: -19.4636 
+Epoch: 318 
+Training loss: -19.8089 
+Epoch: 319 
+Training loss: -19.7861 
+Epoch: 320 
+Training loss: -19.4615 
+Epoch: 321 
+Training loss: -19.7161 
+Epoch: 322 
+Training loss: -19.6784 
+Epoch: 323 
+Training loss: -19.6226 
+Epoch: 324 
+Training loss: -19.8982 
+Epoch: 325 
+Training loss: -19.7575 
+Epoch: 326 
+Training loss: -19.7133 
+Epoch: 327 
+Training loss: -19.7868 
+Epoch: 328 
+Training loss: -19.9076 
+Epoch: 329 
+Training loss: -19.6778 
+Epoch: 330 
+Training loss: -19.8005 
+Epoch: 331 
+Training loss: -19.4297 
+Epoch: 332 
+Training loss: -19.7757 
+Epoch: 333 
+Training loss: -20.0919 
+Epoch: 334 
+Training loss: -19.6465 
+Epoch: 335 
+Training loss: -20.1448 
+Epoch: 336 
+Training loss: -19.5083 
+Epoch: 337 
+Training loss: -19.6874 
+Epoch: 338 
+Training loss: -20.1675 
+Epoch: 339 
+Training loss: -19.9037 
+Epoch: 340 
+Training loss: -19.5579 
+Epoch: 341 
+Training loss: -19.7249 
+Epoch: 342 
+Training loss: -19.3729 
+Epoch: 343 
+Training loss: -19.4784 
+Epoch: 344 
+Training loss: -19.6208 
+Epoch: 345 
+Training loss: -19.7711 
+Epoch: 346 
+Training loss: -19.8460 
+Epoch: 347 
+Training loss: -19.9598 
+Epoch: 348 
+Training loss: -19.4645 
+Epoch: 349 
+Training loss: -19.3684 
+Epoch: 350 
+Training loss: -19.7047 
+Epoch: 351 
+Training loss: -20.1263 
+Epoch: 352 
+Training loss: -19.7282 
+Epoch: 353 
+Training loss: -19.9833 
+Epoch: 354 
+Training loss: -19.6213 
+Epoch: 355 
+Training loss: -19.6742 
+Epoch: 356 
+Training loss: -19.7428 
+Epoch: 357 
+Training loss: -19.4573 
+Epoch: 358 
+Training loss: -19.9936 
+Epoch: 359 
+Training loss: -19.2518 
+Epoch: 360 
+Training loss: -19.7213 
+Epoch: 361 
+Training loss: -20.0696 
+Epoch: 362 
+Training loss: -20.0046 
+Epoch: 363 
+Training loss: -19.3112 
+Epoch: 364 
+Training loss: -19.7708 
+Epoch: 365 
+Training loss: -19.6389 
+Epoch: 366 
+Training loss: -19.6163 
+Epoch: 367 
+Training loss: -19.9658 
+Epoch: 368 
+Training loss: -19.3326 
+Epoch: 369 
+Training loss: -19.7802 
+Epoch: 370 
+Training loss: -19.9880 
+Epoch: 371 
+Training loss: -19.8902 
+Epoch: 372 
+Training loss: -19.5445 
+Epoch: 373 
+Training loss: -19.6154 
+Epoch: 374 
+Training loss: -19.9045 
+Epoch: 375 
+Training loss: -19.6240 
+Epoch: 376 
+Training loss: -19.7359 
+Epoch: 377 
+Training loss: -19.9547 
+Epoch: 378 
+Training loss: -19.9240 
+Epoch: 379 
+Training loss: -19.6002 
+Epoch: 380 
+Training loss: -19.6202 
+Epoch: 381 
+Training loss: -19.7167 
+Epoch: 382 
+Training loss: -19.9569 
+Epoch: 383 
+Training loss: -19.6123 
+Epoch: 384 
+Training loss: -19.4616 
+Epoch: 385 
+Training loss: -19.9810 
+Epoch: 386 
+Training loss: -19.9709 
+Epoch: 387 
+Training loss: -19.4324 
+Epoch: 388 
+Training loss: -19.9916 
+Epoch: 389 
+Training loss: -20.0091 
+Epoch: 390 
+Training loss: -19.5775 
+Epoch: 391 
+Training loss: -19.2100 
+Epoch: 392 
+Training loss: -20.2030 
+Epoch: 393 
+Training loss: -19.9850 
+Epoch: 394 
+Training loss: -19.7032 
+Epoch: 395 
+Training loss: -19.6483 
+Epoch: 396 
+Training loss: -19.7464 
+Epoch: 397 
+Training loss: -19.4314 
+Epoch: 398 
+Training loss: -20.0335 
+Epoch: 399 
+Training loss: -20.0390 
+Epoch: 400 
+Training loss: -19.6112 
+Epoch: 401 
+Training loss: -19.6101 
+Epoch: 402 
+Training loss: -19.4485 
+Epoch: 403 
+Training loss: -19.8083 
+Epoch: 404 
+Training loss: -19.6569 
+Epoch: 405 
+Training loss: -20.1788 
+Epoch: 406 
+Training loss: -19.7868 
+Epoch: 407 
+Training loss: -19.6558 
+Epoch: 408 
+Training loss: -19.4136 
+Epoch: 409 
+Training loss: -19.0494 
+Epoch: 410 
+Training loss: -19.5107 
+Epoch: 411 
+Training loss: -19.7585 
+Epoch: 412 
+Training loss: -19.6762 
+Epoch: 413 
+Training loss: -19.4787 
+Epoch: 414 
+Training loss: -19.8006 
+Epoch: 415 
+Training loss: -19.6099 
+Epoch: 416 
+Training loss: -19.6263 
+Epoch: 417 
+Training loss: -19.6120 
+Epoch: 418 
+Training loss: -19.5169 
+Epoch: 419 
+Training loss: -19.8771 
+Epoch: 420 
+Training loss: -19.8613 
+Epoch: 421 
+Training loss: -19.4918 
+Epoch: 422 
+Training loss: -19.6129 
+Epoch: 423 
+Training loss: -19.8049 
+Epoch: 424 
+Training loss: -19.5230 
+Epoch: 425 
+Training loss: -19.5678 
+Epoch: 426 
+Training loss: -20.3535 
+Epoch: 427 
+Training loss: -19.7324 
+Epoch: 428 
+Training loss: -19.7907 
+Epoch: 429 
+Training loss: -19.7946 
+Epoch: 430 
+Training loss: -19.6330 
+Epoch: 431 
+Training loss: -19.6760 
+Epoch: 432 
+Training loss: -20.2573 
+Epoch: 433 
+Training loss: -19.3968 
+Epoch: 434 
+Training loss: -20.0331 
+Epoch: 435 
+Training loss: -19.4827 
+Epoch: 436 
+Training loss: -19.7168 
+Epoch: 437 
+Training loss: -19.8305 
+Epoch: 438 
+Training loss: -20.0624 
+Epoch: 439 
+Training loss: -19.6067 
+Epoch: 440 
+Training loss: -19.4570 
+Epoch: 441 
+Training loss: -19.9755 
+Epoch: 442 
+Training loss: -19.3341 
+Epoch: 443 
+Training loss: -19.9318 
+Epoch: 444 
+Training loss: -19.9436 
+Epoch: 445 
+Training loss: -20.0976 
+Epoch: 446 
+Training loss: -19.8770 
+Epoch: 447 
+Training loss: -19.4967 
+Epoch: 448 
+Training loss: -19.8971 
+Epoch: 449 
+Training loss: -19.4718 
+Epoch: 450 
+Training loss: -19.4128 
+Epoch: 451 
+Training loss: -19.9710 
+Epoch: 452 
+Training loss: -19.9721 
+Epoch: 453 
+Training loss: -19.7552 
+Epoch: 454 
+Training loss: -19.7409 
+Epoch: 455 
+Training loss: -19.2369 
+Epoch: 456 
+Training loss: -19.7208 
+Epoch: 457 
+Training loss: -19.8674 
+Epoch: 458 
+Training loss: -19.6574 
+Epoch: 459 
+Training loss: -19.6816 
+Epoch: 460 
+Training loss: -20.0582 
+Epoch: 461 
+Training loss: -19.8587 
+Epoch: 462 
+Training loss: -19.7294 
+Epoch: 463 
+Training loss: -19.3868 
+Epoch: 464 
+Training loss: -19.8924 
+Epoch: 465 
+Training loss: -19.2609 
+Epoch: 466 
+Training loss: -19.3090 
+Epoch: 467 
+Training loss: -19.8069 
+Epoch: 468 
+Training loss: -20.0993 
+Epoch: 469 
+Training loss: -19.3650 
+Epoch: 470 
+Training loss: -19.3765 
+Epoch: 471 
+Training loss: -19.8822 
+Epoch: 472 
+Training loss: -19.7518 
+Epoch: 473 
+Training loss: -19.7377 
+Epoch: 474 
+Training loss: -19.9559 
+Epoch: 475 
+Training loss: -19.0960 
+Epoch: 476 
+Training loss: -20.0290 
+Epoch: 477 
+Training loss: -20.1351 
+Epoch: 478 
+Training loss: -19.7016 
+Epoch: 479 
+Training loss: -20.0904 
+Epoch: 480 
+Training loss: -19.9254 
+Epoch: 481 
+Training loss: -19.7332 
+Epoch: 482 
+Training loss: -20.0060 
+Epoch: 483 
+Training loss: -19.5712 
+Epoch: 484 
+Training loss: -19.7087 
+Epoch: 485 
+Training loss: -20.0942 
+Epoch: 486 
+Training loss: -19.8591 
+Epoch: 487 
+Training loss: -20.1423 
+Epoch: 488 
+Training loss: -19.6398 
+Epoch: 489 
+Training loss: -19.5750 
+Epoch: 490 
+Training loss: -19.9370 
+Epoch: 491 
+Training loss: -19.7108 
+Epoch: 492 
+Training loss: -19.4903 
+Epoch: 493 
+Training loss: -19.9165 
+Epoch: 494 
+Training loss: -19.6973 
+Epoch: 495 
+Training loss: -19.7595 
+Epoch: 496 
+Training loss: -19.5865 
+Epoch: 497 
+Training loss: -19.7550 
+Epoch: 498 
+Training loss: -20.1148 
+Epoch: 499 
+Training loss: -20.3345 
+Epoch: 500 
+Training loss: -19.8137 
+Epoch: 501 
+Training loss: -20.3456 
+Epoch: 502 
+Training loss: -19.8170 
+Epoch: 503 
+Training loss: -20.1196 
+Epoch: 504 
+Training loss: -19.6920 
+Epoch: 505 
+Training loss: -19.8267 
+Epoch: 506 
+Training loss: -20.0227 
+Epoch: 507 
+Training loss: -19.8776 
+Epoch: 508 
+Training loss: -20.2925 
+Epoch: 509 
+Training loss: -20.0268 
+Epoch: 510 
+Training loss: -19.5559 
+Epoch: 511 
+Training loss: -19.6966 
+Epoch: 512 
+Training loss: -19.8370 
+Epoch: 513 
+Training loss: -20.2585 
+Epoch: 514 
+Training loss: -19.6326 
+Epoch: 515 
+Training loss: -19.6010 
+Epoch: 516 
+Training loss: -19.9611 
+Epoch: 517 
+Training loss: -20.1129 
+Epoch: 518 
+Training loss: -19.9458 
+Epoch: 519 
+Training loss: -19.8025 
+Epoch: 520 
+Training loss: -19.6302 
+Epoch: 521 
+Training loss: -19.7528 
+Epoch: 522 
+Training loss: -18.6162 
+Epoch: 523 
+Training loss: -19.3704 
+Epoch: 524 
+Training loss: -20.0422 
+Epoch: 525 
+Training loss: -19.6865 
+Epoch: 526 
+Training loss: -19.8412 
+Epoch: 527 
+Training loss: -19.7587 
+Epoch: 528 
+Training loss: -19.8537 
+Epoch: 529 
+Training loss: -20.2537 
+Epoch: 530 
+Training loss: -20.1295 
+Epoch: 531 
+Training loss: -19.8369 
+Epoch: 532 
+Training loss: -19.6573 
+Epoch: 533 
+Training loss: -20.0280 
+Epoch: 534 
+Training loss: -19.8126 
+Epoch: 535 
+Training loss: -20.0317 
+Epoch: 536 
+Training loss: -19.8876 
+Epoch: 537 
+Training loss: -19.7805 
+Epoch: 538 
+Training loss: -19.6628 
+Epoch: 539 
+Training loss: -20.0405 
+Epoch: 540 
+Training loss: -19.5385 
+Epoch: 541 
+Training loss: -19.6842 
+Epoch: 542 
+Training loss: -19.7229 
+Epoch: 543 
+Training loss: -19.7915 
+Epoch: 544 
+Training loss: -19.8641 
+Epoch: 545 
+Training loss: -19.8152 
+Epoch: 546 
+Training loss: -19.7259 
+Epoch: 547 
+Training loss: -19.5026 
+Epoch: 548 
+Training loss: -19.7538 
+Epoch: 549 
+Training loss: -19.8783 
+Epoch: 550 
+Training loss: -19.6171 
+Epoch: 551 
+Training loss: -19.6677 
+Epoch: 552 
+Training loss: -19.5174 
+Epoch: 553 
+Training loss: -19.7776 
+Epoch: 554 
+Training loss: -20.1958 
+Epoch: 555 
+Training loss: -19.6057 
+Epoch: 556 
+Training loss: -19.9609 
+Epoch: 557 
+Training loss: -19.8919 
+Epoch: 558 
+Training loss: -20.0427 
+Epoch: 559 
+Training loss: -19.8876 
+Epoch: 560 
+Training loss: -19.8896 
+Epoch: 561 
+Training loss: -19.7024 
+Epoch: 562 
+Training loss: -20.0113 
+Epoch: 563 
+Training loss: -19.8216 
+Epoch: 564 
+Training loss: -20.2209 
+Epoch: 565 
+Training loss: -20.2898 
+Epoch: 566 
+Training loss: -19.7918 
+Epoch: 567 
+Training loss: -19.6772 
+Epoch: 568 
+Training loss: -20.1417 
+Epoch: 569 
+Training loss: -19.8259 
+Epoch: 570 
+Training loss: -19.8983 
+Epoch: 571 
+Training loss: -19.8492 
+Epoch: 572 
+Training loss: -20.2145 
+Epoch: 573 
+Training loss: -19.5902 
+Epoch: 574 
+Training loss: -19.7325 
+Epoch: 575 
+Training loss: -19.8387 
+Epoch: 576 
+Training loss: -20.1458 
+Epoch: 577 
+Training loss: -19.3208 
+Epoch: 578 
+Training loss: -19.8602 
+Epoch: 579 
+Training loss: -19.7741 
+Epoch: 580 
+Training loss: -19.9638 
+Epoch: 581 
+Training loss: -20.0418 
+Epoch: 582 
+Training loss: -19.5630 
+Epoch: 583 
+Training loss: -19.5613 
+Epoch: 584 
+Training loss: -19.7307 
+Epoch: 585 
+Training loss: -19.5994 
+Epoch: 586 
+Training loss: -20.1930 
+Epoch: 587 
+Training loss: -19.7490 
+Epoch: 588 
+Training loss: -19.4340 
+Epoch: 589 
+Training loss: -19.9614 
+Epoch: 590 
+Training loss: -19.3614 
+Epoch: 591 
+Training loss: -20.2759 
+Epoch: 592 
+Training loss: -19.2213 
+Epoch: 593 
+Training loss: -19.3563 
+Epoch: 594 
+Training loss: -19.7072 
+Epoch: 595 
+Training loss: -20.0571 
+Epoch: 596 
+Training loss: -19.8070 
+Epoch: 597 
+Training loss: -19.6825 
+Epoch: 598 
+Training loss: -19.5142 
+Epoch: 599 
+Training loss: -19.8377 
+Epoch: 600 
+Training loss: -19.3491 
+Epoch: 601 
+Training loss: -19.6699 
+Epoch: 602 
+Training loss: -19.5431 
+Epoch: 603 
+Training loss: -19.5292 
+Epoch: 604 
+Training loss: -19.3626 
+Epoch: 605 
+Training loss: -19.2126 
+Epoch: 606 
+Training loss: -19.8260 
+Epoch: 607 
+Training loss: -19.3651 
+Epoch: 608 
+Training loss: -19.6404 
+Epoch: 609 
+Training loss: -19.0749 
+Epoch: 610 
+Training loss: -19.8901 
+Epoch: 611 
+Training loss: -18.8002 
+Epoch: 612 
+Training loss: -19.2556 
+Epoch: 613 
+Training loss: -19.6506 
+Epoch: 614 
+Training loss: -19.2439 
+Epoch: 615 
+Training loss: -19.5296 
+Epoch: 616 
+Training loss: -19.8230 
+Epoch: 617 
+Training loss: -19.2059 
+Epoch: 618 
+Training loss: -19.8459 
+Epoch: 619 
+Training loss: -19.5588 
+Epoch: 620 
+Training loss: -19.4909 
+Epoch: 621 
+Training loss: -19.2947 
+Epoch: 622 
+Training loss: -19.7725 
+Epoch: 623 
+Training loss: -19.6872 
+Epoch: 624 
+Training loss: -19.7707 
+Epoch: 625 
+Training loss: -19.7394 
+Epoch: 626 
+Training loss: -19.7851 
+Epoch: 627 
+Training loss: -20.2100 
+Epoch: 628 
+Training loss: -19.6174 
+Epoch: 629 
+Training loss: -19.9939 
+Epoch: 630 
+Training loss: -19.9902 
+Epoch: 631 
+Training loss: -19.4798 
+Epoch: 632 
+Training loss: -19.4947 
+Epoch: 633 
+Training loss: -19.8849 
+Epoch: 634 
+Training loss: -19.5418 
+Epoch: 635 
+Training loss: -19.7948 
+Epoch: 636 
+Training loss: -19.8485 
+Epoch: 637 
+Training loss: -19.8311 
+Epoch: 638 
+Training loss: -19.6662 
+Epoch: 639 
+Training loss: -19.8017 
+Epoch: 640 
+Training loss: -19.6807 
+Epoch: 641 
+Training loss: -19.6324 
+Epoch: 642 
+Training loss: -19.7801 
+Epoch: 643 
+Training loss: -19.7368 
+Epoch: 644 
+Training loss: -19.9136 
+Epoch: 645 
+Training loss: -20.4858 
+Epoch: 646 
+Training loss: -19.4613 
+Epoch: 647 
+Training loss: -19.6218 
+Epoch: 648 
+Training loss: -20.0701 
+Epoch: 649 
+Training loss: -19.8720 
+Epoch: 650 
+Training loss: -19.8959 
+Epoch: 651 
+Training loss: -20.0955 
+Epoch: 652 
+Training loss: -19.5123 
+Epoch: 653 
+Training loss: -19.9149 
+Epoch: 654 
+Training loss: -19.8676 
+Epoch: 655 
+Training loss: -19.5716 
+Epoch: 656 
+Training loss: -19.7596 
+Epoch: 657 
+Training loss: -20.1866 
+Epoch: 658 
+Training loss: -19.8533 
+Epoch: 659 
+Training loss: -19.7805 
+Epoch: 660 
+Training loss: -20.0898 
+Epoch: 661 
+Training loss: -19.9784 
+Epoch: 662 
+Training loss: -20.3347 
+Epoch: 663 
+Training loss: -19.8114 
+Epoch: 664 
+Training loss: -19.6690 
+Epoch: 665 
+Training loss: -20.2355 
+Epoch: 666 
+Training loss: -20.0741 
+Epoch: 667 
+Training loss: -19.7186 
+Epoch: 668 
+Training loss: -19.9218 
+Epoch: 669 
+Training loss: -19.9527 
+Epoch: 670 
+Training loss: -19.8744 
+Epoch: 671 
+Training loss: -20.1670 
+Epoch: 672 
+Training loss: -19.8077 
+Epoch: 673 
+Training loss: -19.9704 
+Epoch: 674 
+Training loss: -19.7989 
+Epoch: 675 
+Training loss: -20.0252 
+Epoch: 676 
+Training loss: -19.7707 
+Epoch: 677 
+Training loss: -19.6172 
+Epoch: 678 
+Training loss: -20.0948 
+Epoch: 679 
+Training loss: -20.1680 
+Epoch: 680 
+Training loss: -19.4371 
+Epoch: 681 
+Training loss: -20.1499 
+Epoch: 682 
+Training loss: -20.1731 
+Epoch: 683 
+Training loss: -20.2687 
+Epoch: 684 
+Training loss: -19.7695 
+Epoch: 685 
+Training loss: -19.7604 
+Epoch: 686 
+Training loss: -20.0793 
+Epoch: 687 
+Training loss: -19.7252 
+Epoch: 688 
+Training loss: -20.3671 
+Epoch: 689 
+Training loss: -19.6222 
+Epoch: 690 
+Training loss: -19.8478 
+Epoch: 691 
+Training loss: -19.8685 
+Epoch: 692 
+Training loss: -20.0206 
+Epoch: 693 
+Training loss: -19.6921 
+Epoch: 694 
+Training loss: -19.8996 
+Epoch: 695 
+Training loss: -19.9416 
+Epoch: 696 
+Training loss: -19.7186 
+Epoch: 697 
+Training loss: -19.6323 
+Epoch: 698 
+Training loss: -19.8505 
+Epoch: 699 
+Training loss: -19.8871 
+Epoch: 700 
+Training loss: -19.7429 
+Epoch: 701 
+Training loss: -19.9358 
+Epoch: 702 
+Training loss: -19.7506 
+Epoch: 703 
+Training loss: -19.8304 
+Epoch: 704 
+Training loss: -19.9713 
+Epoch: 705 
+Training loss: -20.0985 
+Epoch: 706 
+Training loss: -19.9484 
+Epoch: 707 
+Training loss: -19.7942 
+Epoch: 708 
+Training loss: -19.5220 
+Epoch: 709 
+Training loss: -19.9494 
+Epoch: 710 
+Training loss: -19.9219 
+Epoch: 711 
+Training loss: -19.8746 
+Epoch: 712 
+Training loss: -19.9276 
+Epoch: 713 
+Training loss: -20.0840 
+Epoch: 714 
+Training loss: -20.2873 
+Epoch: 715 
+Training loss: -20.2111 
+Epoch: 716 
+Training loss: -20.0750 
+Epoch: 717 
+Training loss: -19.9407 
+Epoch: 718 
+Training loss: -19.6682 
+Epoch: 719 
+Training loss: -19.9785 
+Epoch: 720 
+Training loss: -20.2726 
+Epoch: 721 
+Training loss: -19.8844 
+Epoch: 722 
+Training loss: -19.6667 
+Epoch: 723 
+Training loss: -19.5564 
+Epoch: 724 
+Training loss: -20.0363 
+Epoch: 725 
+Training loss: -19.6116 
+Epoch: 726 
+Training loss: -19.7015 
+Epoch: 727 
+Training loss: -19.8717 
+Epoch: 728 
+Training loss: -19.4427 
+Epoch: 729 
+Training loss: -19.8773 
+Epoch: 730 
+Training loss: -19.6952 
+Epoch: 731 
+Training loss: -20.4050 
+Epoch: 732 
+Training loss: -20.0505 
+Epoch: 733 
+Training loss: -20.0404 
+Epoch: 734 
+Training loss: -20.1465 
+Epoch: 735 
+Training loss: -19.9523 
+Epoch: 736 
+Training loss: -19.9630 
+Epoch: 737 
+Training loss: -20.0025 
+Epoch: 738 
+Training loss: -20.1359 
+Epoch: 739 
+Training loss: -19.7309 
+Epoch: 740 
+Training loss: -20.2555 
+Epoch: 741 
+Training loss: -19.8313 
+Epoch: 742 
+Training loss: -19.5037 
+Epoch: 743 
+Training loss: -19.5973 
+Epoch: 744 
+Training loss: -19.9585 
+Epoch: 745 
+Training loss: -20.0573 
+Epoch: 746 
+Training loss: -20.2785 
+Epoch: 747 
+Training loss: -19.7012 
+Epoch: 748 
+Training loss: -19.7198 
+Epoch: 749 
+Training loss: -19.9944 
+Epoch: 750 
+Training loss: -19.7938 
+Epoch: 751 
+Training loss: -20.0997 
+Epoch: 752 
+Training loss: -19.8983 
+Epoch: 753 
+Training loss: -19.7471 
+Epoch: 754 
+Training loss: -19.6841 
+Epoch: 755 
+Training loss: -20.0810 
+Epoch: 756 
+Training loss: -19.8130 
+Epoch: 757 
+Training loss: -19.5776 
+Epoch: 758 
+Training loss: -19.9959 
+Epoch: 759 
+Training loss: -20.0986 
+Epoch: 760 
+Training loss: -19.7792 
+Epoch: 761 
+Training loss: -20.1740 
+Epoch: 762 
+Training loss: -20.0296 
+Epoch: 763 
+Training loss: -19.8793 
+Epoch: 764 
+Training loss: -19.7557 
+Epoch: 765 
+Training loss: -19.8582 
+Epoch: 766 
+Training loss: -20.1434 
+Epoch: 767 
+Training loss: -19.7232 
+Epoch: 768 
+Training loss: -19.9094 
+Epoch: 769 
+Training loss: -20.0663 
+Epoch: 770 
+Training loss: -20.5346 
+Epoch: 771 
+Training loss: -20.1838 
+Epoch: 772 
+Training loss: -19.9114 
+Epoch: 773 
+Training loss: -19.9569 
+Epoch: 774 
+Training loss: -19.8866 
+Epoch: 775 
+Training loss: -20.0884 
+Epoch: 776 
+Training loss: -20.0680 
+Epoch: 777 
+Training loss: -20.1594 
+Epoch: 778 
+Training loss: -20.3248 
+Epoch: 779 
+Training loss: -20.1026 
+Epoch: 780 
+Training loss: -19.8449 
+Epoch: 781 
+Training loss: -20.2818 
+Epoch: 782 
+Training loss: -19.8525 
+Epoch: 783 
+Training loss: -20.0873 
+Epoch: 784 
+Training loss: -19.7621 
+Epoch: 785 
+Training loss: -20.0591 
+Epoch: 786 
+Training loss: -19.7841 
+Epoch: 787 
+Training loss: -19.9868 
+Epoch: 788 
+Training loss: -19.6110 
+Epoch: 789 
+Training loss: -19.8227 
+Epoch: 790 
+Training loss: -20.3044 
+Epoch: 791 
+Training loss: -19.8068 
+Epoch: 792 
+Training loss: -19.6687 
+Epoch: 793 
+Training loss: -20.2452 
+Epoch: 794 
+Training loss: -19.6683 
+Epoch: 795 
+Training loss: -19.6505 
+Epoch: 796 
+Training loss: -19.5440 
+Epoch: 797 
+Training loss: -19.7695 
+Epoch: 798 
+Training loss: -19.7976 
+Epoch: 799 
+Training loss: -19.5428 
+Epoch: 800 
+Training loss: -20.3563 
+Epoch: 801 
+Training loss: -19.8112 
+Epoch: 802 
+Training loss: -19.9215 
+Epoch: 803 
+Training loss: -19.7830 
+Epoch: 804 
+Training loss: -19.7123 
+Epoch: 805 
+Training loss: -19.9346 
+Epoch: 806 
+Training loss: -20.0911 
+Epoch: 807 
+Training loss: -19.8130 
+Epoch: 808 
+Training loss: -19.5996 
+Epoch: 809 
+Training loss: -20.0139 
+Epoch: 810 
+Training loss: -19.8009 
+Epoch: 811 
+Training loss: -19.8517 
+Epoch: 812 
+Training loss: -19.6762 
+Epoch: 813 
+Training loss: -19.7327 
+Epoch: 814 
+Training loss: -19.9012 
+Epoch: 815 
+Training loss: -19.9583 
+Epoch: 816 
+Training loss: -19.9613 
+Epoch: 817 
+Training loss: -19.8364 
+Epoch: 818 
+Training loss: -20.1308 
+Epoch: 819 
+Training loss: -19.7238 
+Epoch: 820 
+Training loss: -20.0557 
+Epoch: 821 
+Training loss: -20.1056 
+Epoch: 822 
+Training loss: -20.0362 
+Epoch: 823 
+Training loss: -20.1197 
+Epoch: 824 
+Training loss: -20.2516 
+Epoch: 825 
+Training loss: -20.0930 
+Epoch: 826 
+Training loss: -19.9013 
+Epoch: 827 
+Training loss: -20.0679 
+Epoch: 828 
+Training loss: -19.7342 
+Epoch: 829 
+Training loss: -19.6542 
+Epoch: 830 
+Training loss: -19.9546 
+Epoch: 831 
+Training loss: -19.8876 
+Epoch: 832 
+Training loss: -20.1738 
+Epoch: 833 
+Training loss: -20.2319 
+Epoch: 834 
+Training loss: -19.9671 
+Epoch: 835 
+Training loss: -19.7137 
+Epoch: 836 
+Training loss: -19.7758 
+Epoch: 837 
+Training loss: -20.0257 
+Epoch: 838 
+Training loss: -20.3462 
+Epoch: 839 
+Training loss: -19.8780 
+Epoch: 840 
+Training loss: -19.8947 
+Epoch: 841 
+Training loss: -19.7232 
+Epoch: 842 
+Training loss: -19.7745 
+Epoch: 843 
+Training loss: -19.9914 
+Epoch: 844 
+Training loss: -20.0206 
+Epoch: 845 
+Training loss: -19.6690 
+Epoch: 846 
+Training loss: -19.7577 
+Epoch: 847 
+Training loss: -19.9435 
+Epoch: 848 
+Training loss: -19.9063 
+Epoch: 849 
+Training loss: -20.0468 
+Epoch: 850 
+Training loss: -20.0035 
+Epoch: 851 
+Training loss: -20.0900 
+Epoch: 852 
+Training loss: -20.1482 
+Epoch: 853 
+Training loss: -19.6752 
+Epoch: 854 
+Training loss: -19.2584 
+Epoch: 855 
+Training loss: -20.0775 
+Epoch: 856 
+Training loss: -19.9902 
+Epoch: 857 
+Training loss: -19.9399 
+Epoch: 858 
+Training loss: -19.6842 
+Epoch: 859 
+Training loss: -19.8236 
+Epoch: 860 
+Training loss: -19.8610 
+Epoch: 861 
+Training loss: -20.0956 
+Epoch: 862 
+Training loss: -20.2556 
+Epoch: 863 
+Training loss: -19.6499 
+Epoch: 864 
+Training loss: -19.8944 
+Epoch: 865 
+Training loss: -19.8669 
+Epoch: 866 
+Training loss: -19.4278 
+Epoch: 867 
+Training loss: -20.0862 
+Epoch: 868 
+Training loss: -20.1702 
+Epoch: 869 
+Training loss: -19.8235 
+Epoch: 870 
+Training loss: -19.9467 
+Epoch: 871 
+Training loss: -19.7194 
+Epoch: 872 
+Training loss: -20.0001 
+Epoch: 873 
+Training loss: -19.4284 
+Epoch: 874 
+Training loss: -19.9770 
+Epoch: 875 
+Training loss: -19.2818 
+Epoch: 876 
+Training loss: -19.5074 
+Epoch: 877 
+Training loss: -20.2392 
+Epoch: 878 
+Training loss: -19.8512 
+Epoch: 879 
+Training loss: -19.9866 
+Epoch: 880 
+Training loss: -19.8996 
+Epoch: 881 
+Training loss: -20.1912 
+Epoch: 882 
+Training loss: -19.9477 
+Epoch: 883 
+Training loss: -19.6407 
+Epoch: 884 
+Training loss: -19.7950 
+Epoch: 885 
+Training loss: -19.8421 
+Epoch: 886 
+Training loss: -19.6962 
+Epoch: 887 
+Training loss: -19.7804 
+Epoch: 888 
+Training loss: -19.5388 
+Epoch: 889 
+Training loss: -19.8129 
+Epoch: 890 
+Training loss: -19.6206 
+Epoch: 891 
+Training loss: -19.8953 
+Epoch: 892 
+Training loss: -20.0667 
+Epoch: 893 
+Training loss: -19.6447 
+Epoch: 894 
+Training loss: -19.7887 
+Epoch: 895 
+Training loss: -19.9004 
+Epoch: 896 
+Training loss: -19.7061 
+Epoch: 897 
+Training loss: -19.7951 
+Epoch: 898 
+Training loss: -19.9510 
+Epoch: 899 
+Training loss: -20.1996 
+Epoch: 900 
+Training loss: -20.2264 
+Epoch: 901 
+Training loss: -19.9675 
+Epoch: 902 
+Training loss: -19.9296 
+Epoch: 903 
+Training loss: -19.6242 
+Epoch: 904 
+Training loss: -19.8738 
+Epoch: 905 
+Training loss: -19.4552 
+Epoch: 906 
+Training loss: -20.0676 
+Epoch: 907 
+Training loss: -20.0133 
+Epoch: 908 
+Training loss: -20.0754 
+Epoch: 909 
+Training loss: -20.1761 
+Epoch: 910 
+Training loss: -20.1794 
+Epoch: 911 
+Training loss: -19.9539 
+Epoch: 912 
+Training loss: -19.9162 
+Epoch: 913 
+Training loss: -19.8478 
+Epoch: 914 
+Training loss: -19.6756 
+Epoch: 915 
+Training loss: -19.9148 
+Epoch: 916 
+Training loss: -20.1874 
+Epoch: 917 
+Training loss: -20.1945 
+Epoch: 918 
+Training loss: -19.6887 
+Epoch: 919 
+Training loss: -20.4641 
+Epoch: 920 
+Training loss: -20.0572 
+Epoch: 921 
+Training loss: -19.8592 
+Epoch: 922 
+Training loss: -20.1202 
+Epoch: 923 
+Training loss: -19.5324 
+Epoch: 924 
+Training loss: -19.8666 
+Epoch: 925 
+Training loss: -20.0105 
+Epoch: 926 
+Training loss: -19.6184 
+Epoch: 927 
+Training loss: -19.7669 
+Epoch: 928 
+Training loss: -19.6256 
+Epoch: 929 
+Training loss: -19.7892 
+Epoch: 930 
+Training loss: -19.6394 
+Epoch: 931 
+Training loss: -19.7910 
+Epoch: 932 
+Training loss: -19.8274 
+Epoch: 933 
+Training loss: -19.7267 
+Epoch: 934 
+Training loss: -19.7444 
+Epoch: 935 
+Training loss: -19.9757 
+Epoch: 936 
+Training loss: -19.8797 
+Epoch: 937 
+Training loss: -19.6109 
+Epoch: 938 
+Training loss: -19.7618 
+Epoch: 939 
+Training loss: -19.6551 
+Epoch: 940 
+Training loss: -19.5704 
+Epoch: 941 
+Training loss: -19.7216 
+Epoch: 942 
+Training loss: -19.3163 
+Epoch: 943 
+Training loss: -19.5375 
+Epoch: 944 
+Training loss: -19.6186 
+Epoch: 945 
+Training loss: -19.8842 
+Epoch: 946 
+Training loss: -19.7783 
+Epoch: 947 
+Training loss: -19.5250 
+Epoch: 948 
+Training loss: -19.7022 
+Epoch: 949 
+Training loss: -19.8670 
+Epoch: 950 
+Training loss: -19.5352 
+Epoch: 951 
+Training loss: -19.9945 
+Epoch: 952 
+Training loss: -19.9347 
+Epoch: 953 
+Training loss: -19.3868 
+Epoch: 954 
+Training loss: -19.7457 
+Epoch: 955 
+Training loss: -19.8347 
+Epoch: 956 
+Training loss: -19.8942 
+Epoch: 957 
+Training loss: -19.6795 
+Epoch: 958 
+Training loss: -19.6976 
+Epoch: 959 
+Training loss: -19.6696 
+Epoch: 960 
+Training loss: -19.6610 
+Epoch: 961 
+Training loss: -19.3675 
+Epoch: 962 
+Training loss: -19.5531 
+Epoch: 963 
+Training loss: -20.0020 
+Epoch: 964 
+Training loss: -19.7343 
+Epoch: 965 
+Training loss: -19.9768 
+Epoch: 966 
+Training loss: -19.7802 
+Epoch: 967 
+Training loss: -19.7512 
+Epoch: 968 
+Training loss: -19.6354 
+Epoch: 969 
+Training loss: -19.8979 
+Epoch: 970 
+Training loss: -19.4251 
+Epoch: 971 
+Training loss: -19.5932 
+Epoch: 972 
+Training loss: -19.7435 
+Epoch: 973 
+Training loss: -19.5558 
+Epoch: 974 
+Training loss: -19.5843 
+Epoch: 975 
+Training loss: -19.4062 
+Epoch: 976 
+Training loss: -19.6994 
+Epoch: 977 
+Training loss: -19.7086 
+Epoch: 978 
+Training loss: -19.9446 
+Epoch: 979 
+Training loss: -19.8310 
+Epoch: 980 
+Training loss: -19.5702 
+Epoch: 981 
+Training loss: -19.7232 
+Epoch: 982 
+Training loss: -19.7249 
+Epoch: 983 
+Training loss: -19.6859 
+Epoch: 984 
+Training loss: -19.7658 
+Epoch: 985 
+Training loss: -19.7537 
+Epoch: 986 
+Training loss: -19.7227 
+Epoch: 987 
+Training loss: -19.9912 
+Epoch: 988 
+Training loss: -19.9065 
+Epoch: 989 
+Training loss: -19.9065 
+Epoch: 990 
+Training loss: -19.8918 
+Epoch: 991 
+Training loss: -20.1436 
+Epoch: 992 
+Training loss: -20.1466 
+Epoch: 993 
+Training loss: -19.8241 
+Epoch: 994 
+Training loss: -19.8490 
+Epoch: 995 
+Training loss: -20.0395 
+Epoch: 996 
+Training loss: -19.8027 
+Epoch: 997 
+Training loss: -20.1407 
+Epoch: 998 
+Training loss: -20.2050 
+Epoch: 999 
+Training loss: -20.0219 
