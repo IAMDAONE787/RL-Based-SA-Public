@@ -1,0 +1,11 @@
+# @package _global_
+defaults:
+  - base_config
+  - training: ppo
+  - sa: dixon
+n_problems: 64
+problem_dim: 2
+embed_dim: 16
+problem: dixon
+device: cuda:0
+data_path: datasets
