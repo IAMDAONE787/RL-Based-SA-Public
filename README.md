@@ -9,6 +9,25 @@ RL Based SA formulates simulated annealing as a reinforcement-learning problem a
 - **Co-author:** Daniel Liang
 - **Affiliation:** Stony Brook University
 
+## Citation
+
+If you use this repository, please cite:
+
+```bibtex
+@inproceedings{10.5555/3709347.3743807,
+  author    = {Qiu, Nathan and Liang, Daniel},
+  title     = {Reinforcement Learning Based Simulated Annealing},
+  year      = {2025},
+  isbn      = {9798400714269},
+  publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
+  booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems},
+  pages     = {1718--1726},
+  doi       = {10.5555/3709347.3743807},
+  url       = {https://dl.acm.org/doi/10.5555/3709347.3743807},
+  series    = {AAMAS '25}
+}
+```
+
 ## Benchmarks
 
 The paper evaluates RL Based SA on both discrete and continuous optimization problems:
@@ -43,9 +62,15 @@ Install the PyTorch build appropriate for your CUDA or CPU environment if CUDA 1
 
 ## Running experiments
 
-Experiments are configured with [Hydra](https://hydra.cc/). Configuration files are located in `scripts/conf/experiment/` and use the form `<problem>_<method>.yaml`.
+The training entry point is `scripts/main.py`. Experiments are configured with [Hydra](https://hydra.cc/) using YAML files in `scripts/conf/experiment/`, generally named `<problem>_<method>.yaml`. Each experiment file composes the shared configuration with a training method and simulated annealing configuration.
 
-Train a PPO proposal policy:
+Run any available experiment configuration with:
+
+```bash
+python3 scripts/main.py +experiment=<config_file>
+```
+
+For example, train a PPO proposal policy on Knapsack instances with:
 
 ```bash
 python3 scripts/main.py +experiment=knapsack_ppo
@@ -59,18 +84,27 @@ python3 scripts/main.py +experiment=knapsack_ppo \
   ++sa.outer_steps=500
 ```
 
-The principal configuration dataclasses are defined in `neuralsa/configs.py`. Fields under `SAConfig` and `TrainingConfig` are overridden with the `sa.` and `training.` prefixes, respectively. Trained actor weights are written to `outputs/models/`.
+The configuration schema is defined by `NeuralSAExperiment`, `SAConfig`, and `TrainingConfig` in `neuralsa/configs.py`. Override simulated annealing and training fields with the `sa.` and `training.` prefixes, respectively. New experiment YAMLs can be added under `scripts/conf/experiment/` by following the existing configurations.
+
+Hydra runs the scripts from `outputs/`. Trained actor weights are saved as:
+
+```text
+outputs/models/<problem><problem_dim>-<training.method>.pt
+```
 
 ### Evaluation
 
-Evaluate a trained model using the corresponding experiment configuration:
+The evaluation entry point uses the same Hydra experiment configuration and loads the corresponding trained actor from `outputs/models/` by default:
 
 ```bash
 python3 scripts/eval.py +experiment=knapsack_ppo
-python3 scripts/print_results.py +experiment=knapsack_ppo
 ```
 
-Evaluation results are written to `outputs/results/<problem>/`.
+`eval.py` evaluates five random seeds and sweeps its built-in rollout-length multipliers `[1, 2, 5, 10]`. It writes serialized results to `outputs/results/<problem>/`. Aggregate and display those results with:
+
+```bash
+python3 scripts/print_results.py +experiment=knapsack_ppo
+```
 
 ### TSP data
 
@@ -78,25 +112,6 @@ Generate a TSP dataset before running TSP experiments:
 
 ```bash
 python3 datasets/generate_data.py --name test --problem tsp --graph_sizes 20
-```
-
-## Citation
-
-If you use this repository, please cite:
-
-```bibtex
-@inproceedings{10.5555/3709347.3743807,
-  author    = {Qiu, Nathan and Liang, Daniel},
-  title     = {Reinforcement Learning Based Simulated Annealing},
-  year      = {2025},
-  isbn      = {9798400714269},
-  publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
-  booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems},
-  pages     = {1718--1726},
-  doi       = {10.5555/3709347.3743807},
-  url       = {https://dl.acm.org/doi/10.5555/3709347.3743807},
-  series    = {AAMAS '25}
-}
 ```
 
 ## License
