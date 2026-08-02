@@ -1,86 +1,104 @@
 # Reinforcement Learning Based Simulated Annealing
-This repository will contain the implementation for the paper
 
-**Nathan Qiu<sup>\*1</sup>, Daniel Liang<sup>\*1</sup> "Reinforcement Learning Based Simulated Annealing".**
+Official implementation of **Reinforcement Learning Based Simulated Annealing (RL Based SA)**, published at AAMAS 2025.
 
-*Equal contribution
+RL Based SA formulates simulated annealing as a reinforcement-learning problem and trains the neighbor proposal policy with proximal policy optimization (PPO). The method extends Neural SA by adding the change in energy, `ΔE`, to the policy state and by using LSTMs to model dependencies across the full annealing trajectory. The Metropolis acceptance rule and exponential cooling schedule remain fixed.
 
-<sup>1</sup> Stony Brook University.
+- **Paper:** [Reinforcement Learning Based Simulated Annealing](https://dl.acm.org/doi/10.5555/3709347.3743807)
+- **First author:** Nathan Qiu
+- **Co-author:** Daniel Liang
+- **Affiliation:** Stony Brook University
 
- ## Reference
-If you find our work useful, please cite
-```
-@inproceedings{10.5555/3709347.3743807,
-author = {Qiu, Nathan and Liang, Daniel},
-title = {Reinforcement Learning Based Simulated Annealing},
-year = {2025},
-isbn = {9798400714269},
-publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
-booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems},
-pages = {1718–1726},
-series = {AAMAS '25}
-}
-```
+## Benchmarks
 
-## How to install
+The paper evaluates RL Based SA on both discrete and continuous optimization problems:
 
-Make sure to have Python ≥3.10 (tested with Python 3.10.11) and 
-ensure the latest version of `pip` (tested with 22.3.1):
+- Discrete: Knapsack, Bin Packing, and Traveling Salesperson Problem (TSP)
+- Continuous: Rosenbrock, Ackley, and Eggholder functions
+
+The repository also contains configurations for additional continuous test functions used during development.
+
+## Branches
+
+| Branch | Description |
+| --- | --- |
+| [`main`](https://github.com/nathanqiu07/RL-Based-SA-Public/tree/main) | MLP implementation with `ΔE` added to the state |
+| [`LSTM`](https://github.com/nathanqiu07/RL-Based-SA-Public/tree/LSTM) | LSTM implementation that uses annealing trajectory history |
+| [`original-neural-sa`](https://github.com/nathanqiu07/RL-Based-SA-Public/tree/original-neural-sa) | Original Neural SA and comparison baselines |
+
+Use `main` for the added-`ΔE` experiments and `LSTM` for the recurrent experiments reported in the paper.
+
+## Installation
+
+Python 3.10 or newer is recommended. The repository's original setup targets Python 3.10.11, PyTorch 1.13.0, and CUDA 11.7.
+
 ```bash
-pip3 install --upgrade --no-deps pip
-```
-
-Next, install PyTorch 1.13.0 with the appropriate CUDA version (tested with CUDA 11.7):
-```bash
+python3 -m pip install --upgrade --no-deps pip
 python3 -m pip install torch==1.13.0+cu117 --extra-index-url https://download.pytorch.org/whl/cu117
-```
-
-Finally, install the remaining dependencies using pip:
-```bash
-pip3 install -r requirements.txt
-```
-
-To run the code, the project root directory needs to be added to your PYTHONPATH:
-```bash
+python3 -m pip install -r requirements.txt
 export PYTHONPATH="${PYTHONPATH}:$PWD"
 ```
 
+Install the PyTorch build appropriate for your CUDA or CPU environment if CUDA 11.7 is unavailable.
+
 ## Running experiments
-### Training
-The main run file to reproduce all experiments is `main.py`. We use [Hydra](https://hydra.cc/) to configure experiments, so you can retrain our RL Based SA models as follows
-```bash
-python3 scripts/main.py +experiment=<config_file>
-```
-where <config_file> is a yaml file defining the experiment configuration. The experiments in the paper are configured via the config files in the `scripts/conf/experiment` folder, which are named as `<problem>_<method>.yaml`. For instance, to train a Knapsack model using PPO with the configuration used in the paper you should run
+
+Experiments are configured with [Hydra](https://hydra.cc/). Configuration files are located in `scripts/conf/experiment/` and use the form `<problem>_<method>.yaml`.
+
+Train a PPO proposal policy:
+
 ```bash
 python3 scripts/main.py +experiment=knapsack_ppo
 ```
 
-To experiment with different configurations, you can either create a new yaml file and use it on the command line as above, or you can change specific variables with [Hydra's override syntax](https://hydra.cc/docs/advanced/override_grammar/basic/). As an example, if you want to keep the same configuration of the Knapsack experiments with PPO but train with problems of size 100 and for 500 steps, you can do so as follows
+Override configuration values from the command line:
 
 ```bash
-python3 scripts/main.py +experiment=knapsack_ppo ++problem_dim=100 ++sa.outer_steps=500
+python3 scripts/main.py +experiment=knapsack_ppo \
+  ++problem_dim=100 \
+  ++sa.outer_steps=500
 ```
 
-See neuralsa/config.py for an overview of the different configuration variables. Note that for parameters in the SAConfig class you need to prepend its name with "sa" (as in the example above), and for the TrainingConfig class you need to prepend the parameter name with "training".
-
-The trained model is saved in `outputs/models/<problem><problem_dim>-<training.method>`.
+The principal configuration dataclasses are defined in `neuralsa/configs.py`. Fields under `SAConfig` and `TrainingConfig` are overridden with the `sa.` and `training.` prefixes, respectively. Trained actor weights are written to `outputs/models/`.
 
 ### Evaluation
-Evaluation with the same settings used in the paper can be done with `eval.py` script. As before, this can be configured with Hydra, for instance:
+
+Evaluate a trained model using the corresponding experiment configuration:
 
 ```bash
 python3 scripts/eval.py +experiment=knapsack_ppo
-```
-
-The `eval.py` script already sweeps over the different number of steps (`sa.outer_steps`) considered in paper. It also runs vanilla Simulated Annealing and a greedy variant of RL Based SA. The results are stored in `outputs/results/<problem>` folder, and can be aggregated and printed with the `print_results.py` script:
-
-```bash
 python3 scripts/print_results.py +experiment=knapsack_ppo
 ```
 
-Generate TSP data
+Evaluation results are written to `outputs/results/<problem>/`.
+
+### TSP data
+
+Generate a TSP dataset before running TSP experiments:
 
 ```bash
 python3 datasets/generate_data.py --name test --problem tsp --graph_sizes 20
 ```
+
+## Citation
+
+If you use this repository, please cite:
+
+```bibtex
+@inproceedings{10.5555/3709347.3743807,
+  author    = {Qiu, Nathan and Liang, Daniel},
+  title     = {Reinforcement Learning Based Simulated Annealing},
+  year      = {2025},
+  isbn      = {9798400714269},
+  publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
+  booktitle = {Proceedings of the 24th International Conference on Autonomous Agents and Multiagent Systems},
+  pages     = {1718--1726},
+  doi       = {10.5555/3709347.3743807},
+  url       = {https://dl.acm.org/doi/10.5555/3709347.3743807},
+  series    = {AAMAS '25}
+}
+```
+
+## License
+
+See [LICENSE](LICENSE) for licensing terms.
